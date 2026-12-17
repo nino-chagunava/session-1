@@ -1,0 +1,33 @@
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js> node -v
+v20.19.0
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js> cd s01
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js\s01> pwd
+
+Path                                            
+----                                            
+C:\Users\PC\Desktop\10x\Order-of-Code\10x-js\s01
+
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js\s01> node where.js
+ბილიკი ნაპოვნია
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js\s01> cd ..
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js> node where.js
+node:internal/modules/cjs/loader:1215
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\PC\Desktop\10x\Order-of-Code\10x-js\where.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1212:15)
+    at Module._load (node:internal/modules/cjs/loader:1043:27)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at node:internal/main/run_main_module:28:49 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v20.19.0
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js> node s01/where.js
+ბილიკი ნაპოვნია
+PS C:\Users\PC\Desktop\10x\Order-of-Code\10x-js>
+
+
+ვერ იპოვა ფაილი რადგან 10x-js საქაღალდეში იდგა ხოლო where.js არის 10x-js-ში.
